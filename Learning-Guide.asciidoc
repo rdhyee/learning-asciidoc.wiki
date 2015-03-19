@@ -1,5 +1,25 @@
-= Learning Guide
+Learning Guide
+==============
 
-== Getting started
+= Getting started
 
-== Running asciidoctor
+.Optional Title
+
+hello:  I don't get what an optional title for a paragraph is.
+
+= Running asciidoctor
+
+= Source code
+
+[source,python]
+----
+# i just wrote a comment in python
+# and maybe one more
+
+for i in xrange(10):
+    print (i)
+----
+
+= Sample documents
+
+https://gist.github.com/4402636.git[sample AsciiDoc file for testing Asciidoctor] 

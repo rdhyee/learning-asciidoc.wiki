@@ -23,3 +23,21 @@ for i in xrange(10):
 = Sample documents
 
 https://gist.github.com/4402636.git[sample AsciiDoc file for testing Asciidoctor] 
+
+= Blocks
+
+----
+Does this section preserve spaces?
+  preformatting?
+Yes or no?
+----
+
+Paragraph 1. 
+
+Just having spaces in front results in preformatting it seems:
+
+   hello
+   now
+
+Paragraph 2.
+
